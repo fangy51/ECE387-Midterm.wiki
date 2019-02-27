@@ -6,8 +6,11 @@ Basic apply (display result on serial) > [https://youtu.be/EJtL1x808OA](https://
 Together with LCD 1602 Module > [https://youtu.be/4Uymjrx-N8s](https://youtu.be/4Uymjrx-N8s)
 
 
+
 materials used:
 TFmini Lidar Sensor, LCD 1602 Module, Arduino UNO R3 board, wires, 5k ohm resistance and use cable for this project.
+
+
 
 interfaces("x" to UNO):
 
