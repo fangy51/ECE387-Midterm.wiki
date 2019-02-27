@@ -1,18 +1,18 @@
-Welcome to the ECE387-Midterm_YifanFang wiki!
-(Project: Lidar range sensor)
+**## Welcome to the ECE387-Midterm_YifanFang wiki!**
+### (Project: Lidar range sensor)
 
- YouTube live demo link: 
+** YouTube live demo link: **
 Basic apply (display result on serial) > [https://youtu.be/EJtL1x808OA](https://youtu.be/EJtL1x808OA)
 Together with LCD 1602 Module > [https://youtu.be/4Uymjrx-N8s](https://youtu.be/4Uymjrx-N8s)
 
 
 
-materials used:
+**materials used:**
 TFmini Lidar Sensor, LCD 1602 Module, Arduino UNO R3 board, wires, 5k ohm resistance and use cable for this project.
 
 
 
-interfaces("x" to UNO):
+**interfaces("x" to UNO):**
 
 TFMiNi: TXD to 12; RXD to 11; GND to GND; Vcc to 5V.
 
