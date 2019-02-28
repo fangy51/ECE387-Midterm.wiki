@@ -6,8 +6,8 @@
 Basic apply (display result on serial) > [https://youtu.be/EJtL1x808OA](https://youtu.be/EJtL1x808OA)
 Together with LCD 1602 Module > [https://youtu.be/4Uymjrx-N8s](https://youtu.be/4Uymjrx-N8s)
 
-**Code Explanation:**
-There is [TFmini library](https://learn.sparkfun.com/tutorials/tfmini---micro-lidar-module-hookup-guide/all) available online, however, I chose to write my code without library, so that I can have better/deep understanding about how lidar range sensor works.
+**Report:**
+This is my second work about micro-controller(the first one is LED_SOS). I use "TFmini lidar sensor" as the main hardware for this project. There is [TFmini library](https://learn.sparkfun.com/tutorials/tfmini---micro-lidar-module-hookup-guide/all) available online, however, I chose to write my code without library, so that I could have better/deep understanding about how lidar range sensor works. I firstly studied and wrote the basic apply code for Lidar sensor, which display data in serial monitor.(I learned how to call and use serial in arduino and UART, which receive and transmit data) Then I attempted to display results on 7-segments display, but I found this will require too many lines of hard code. So I changed to Liquid crystal display and studied code and circuit connection about it. As I do not have a potentiometer(contrast), I tried to use resistors with different ohms instead. Finally, I find out that resistors between 1k ohm and 10k ohm are suitable(Connect V0 of LCD-resistor-GND instead of Connect V0-contrast-Vcc & GND) and have the data display on LCD correctly.
 
 
 **materials used:**
