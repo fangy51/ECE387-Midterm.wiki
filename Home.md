@@ -9,7 +9,7 @@ Together with LCD 1602 Module > [https://youtu.be/4Uymjrx-N8s](https://youtu.be/
 
 
 **materials used:**
-TFmini Lidar Sensor, LCD 1602 Module, Arduino UNO R3 board, wires, 5k ohm resistor and use cable for this project.
+TFmini Lidar Sensor, LCD 1602 Module, Arduino UNO R3 board, wires, 5k ohm resistor and usb cable than link arduio with computer for this project.
 
 
 
