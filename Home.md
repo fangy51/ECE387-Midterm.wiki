@@ -6,6 +6,8 @@
 Basic apply (display result on serial) > [https://youtu.be/EJtL1x808OA](https://youtu.be/EJtL1x808OA)
 Together with LCD 1602 Module > [https://youtu.be/4Uymjrx-N8s](https://youtu.be/4Uymjrx-N8s)
 
+**Code Explanation:**
+There is [TFmini library](https://learn.sparkfun.com/tutorials/tfmini---micro-lidar-module-hookup-guide/all) available online, however, I chose to write my code without library, so that I can have better/deep understanding about how lidar range sensor works.
 
 
 **materials used:**
