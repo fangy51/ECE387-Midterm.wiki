@@ -19,6 +19,6 @@ TFMiNi: TXD to 12; RXD to 11; GND to GND; Vcc to 5V.
 
 LCD 1602 module: VSS to GND; VDD to 5V; V0 to 5k ohm resistor to GND; RS to 8; RW to GND; E to 6; D4 to 5; D5 TO 4; D6 to 3; D7 to 2; A(LED+) to 5v; K(LED-) to GND.
 
-**Useage:**
+**Use:**
 
 measure distance (range: 30cm ~ 12m)
