@@ -24,6 +24,6 @@ LCD 1602 module: VSS to GND; VDD to 5V; V0 to 5k ohm resistor to GND; RS to 8; R
 **Use:**
 measure distance (range: 30cm ~ 12m)
 
-Hardware link:
+Hardware purchase link:
 [TFMini](https://irlock.com/products/tfmini-rangefinder?variant=15818579050547&utm_campaign=gs-2018-09-19&utm_source=google&utm_medium=smart_campaign&gclid=EAIaIQobChMI8via2JPd4AIVGZ7ACh2NnwzQEAQYASABEgIgwfD_BwE) ,
 [LCD 1602 Module](https://www.aliexpress.com/item/1602-16x2-Character-LCD-Display-Module-HD44780-Controller-Blue-Green-screen-blacklight-LCD1602-LCD-monitor-1602/32833333151.html?src=google&albslr=224144192&src=google&albch=shopping&acnt=494-037-6276&isdl=y&slnk=&plac=&mtctp=&albbt=Google_7_shopping&aff_platform=google&aff_short_key=UneMJZVf&&albagn=888888&albcp=1582410664&albag=59754279756&trgt=296904914040&crea=en32833333151&netw=u&device=c&gclid=EAIaIQobChMIgN25_pPd4AIVjJ6zCh1ewwASEAkYBSABEgLMevD_BwE&gclsrc=aw.ds)
